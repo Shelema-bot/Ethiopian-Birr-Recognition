@@ -1,0 +1,6 @@
+path: C:/Users/negie/OneDrive/Desktop/Birr_Recognition_Project/dataset/detection
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names: ['10', '100', '200', '5', '50']

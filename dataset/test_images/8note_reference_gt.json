@@ -1,0 +1,76 @@
+{
+  "notes": [
+    {
+      "denomination": "10",
+      "x1": 8,
+      "y1": 8,
+      "x2": 232,
+      "y2": 232,
+      "source": "dataset\\ready\\test\\10\\fifty_623_object_2.jpg"
+    },
+    {
+      "denomination": "10",
+      "x1": 240,
+      "y1": 8,
+      "x2": 464,
+      "y2": 232,
+      "source": "dataset\\ready\\test\\10\\ten_115_object_1.jpg"
+    },
+    {
+      "denomination": "50",
+      "x1": 472,
+      "y1": 8,
+      "x2": 696,
+      "y2": 232,
+      "source": "dataset\\ready\\test\\50\\fifty_1004_object_1.jpg"
+    },
+    {
+      "denomination": "50",
+      "x1": 704,
+      "y1": 8,
+      "x2": 928,
+      "y2": 232,
+      "source": "dataset\\ready\\test\\50\\fifty_1010_object_1.jpg"
+    },
+    {
+      "denomination": "100",
+      "x1": 8,
+      "y1": 240,
+      "x2": 232,
+      "y2": 464,
+      "source": "dataset\\ready\\test\\100\\hundred_1004_object_1.jpg"
+    },
+    {
+      "denomination": "100",
+      "x1": 240,
+      "y1": 240,
+      "x2": 464,
+      "y2": 464,
+      "source": "dataset\\ready\\test\\100\\hundred_100_object_1.jpg"
+    },
+    {
+      "denomination": "200",
+      "x1": 472,
+      "y1": 240,
+      "x2": 696,
+      "y2": 464,
+      "source": "dataset\\ready\\test\\200\\twohundred_1000_object_1.jpg"
+    },
+    {
+      "denomination": "200",
+      "x1": 704,
+      "y1": 240,
+      "x2": 928,
+      "y2": 464,
+      "source": "dataset\\ready\\test\\200\\twohundred_1002_object_1.jpg"
+    }
+  ],
+  "expected_counts": {
+    "10": 2,
+    "50": 2,
+    "100": 2,
+    "200": 2
+  },
+  "expected_total_notes": 8,
+  "expected_total_amount": 720
+}
